@@ -1,0 +1,4 @@
+Risk_Segment,Total_Customers,Actual_Churners,Average_Tenure,Average_Monthly_Charges,Average_Total_Charges,Average_Risk,Actual_Churn_Rate,Dominant_Contract,Dominant_Payment_Method
+Low Risk,3096,166,46.588178294573645,53.945623385012915,2851.786304909561,0.11816600987322198,5.361757105943153,Two year,Credit card (automatic)
+Medium Risk,1803,457,30.894620077648362,69.41261785912369,2634.917304492513,0.4443710502831262,25.346644481419855,Month-to-month,Electronic check
+High Risk,2144,1246,13.083022388059701,76.46921641791045,1154.982462686567,0.7651095422664564,58.115671641791046,Month-to-month,Electronic check

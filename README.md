@@ -310,9 +310,12 @@ The dashboard will open in your browser, usually at:
 5. XGBoost Documentation: https://xgboost.readthedocs.io/
 6. LightGBM Documentation: https://lightgbm.readthedocs.io/
 
-## Author
+## Authors
 
 **Shreya Reddy S**
+**Likitha M S**
+**Meghana M**
+**Tejashwini S**
 
 B.Tech – Computer Science and Engineering (Data Analytics)
 
